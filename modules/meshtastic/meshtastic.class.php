@@ -3,7 +3,7 @@
  * Meshtastic
  * @package project
  * @author Wizard <sergejey@gmail.com>
- * @copyright http://majordomo.smartliving.ru/ (c)
+ * @copyright https://ru.majordomohome.com/ (c)
  * @version 0.1 (wizard, 19:12:42 [Dec 14, 2025])
  */
 //
@@ -425,7 +425,7 @@ class meshtastic extends module
     {
         $devices_json_path = ROOT . 'cms/cached/meshtastic_devices.json';
         if (!file_exists($devices_json_path) || filemtime($devices_json_path) < (time() - 60 * 60 * 24 * 30)) {
-            $data = getURL('https://raw.githubusercontent.com/meshtastic/Meshtastic-Android/refs/heads/main/app/src/main/assets/device_hardware.json');
+            $data = getURL('https://raw.githubusercontent.com/meshtastic/Meshtastic-Android/refs/heads/main/androidApp/src/main/assets/device_hardware.json');
             SaveFile($devices_json_path, $data);
         }
 
@@ -534,6 +534,10 @@ class meshtastic extends module
                 }
             }
         }
+        if ($event == 'HOURLY') {
+            //clear old messages
+            SQLExec("DELETE FROM mesh_messages WHERE ADDED < '".date('Y-m-d H:i:s', time() - 30 * 24 * 60 * 60)."'");
+        }
     }
 
     function processCycle()
@@ -552,6 +556,7 @@ class meshtastic extends module
     function install($data = '')
     {
         subscribeToEvent($this->name, 'SAY');
+        subscribeToEvent($this->name, 'HOURLY');
         parent::install();
     }
 
@@ -566,6 +571,9 @@ class meshtastic extends module
     {
         SQLExec('DROP TABLE IF EXISTS mesh_devices');
         SQLExec('DROP TABLE IF EXISTS mesh_properties');
+        SQLExec('DROP TABLE IF EXISTS mesh_messages');
+        SQLExec('DROP TABLE IF EXISTS mesh_channels');
+        SQLExec('DROP TABLE IF EXISTS mesh_text');
         parent::uninstall();
     }
 
