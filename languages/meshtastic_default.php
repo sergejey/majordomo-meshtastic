@@ -20,6 +20,20 @@ $dictionary = array(
 	'MESHTASTIC_GATEWAY' => '(Gateway)',
 	'MESHTASTIC_BATTERY' => 'battery',
 	'MESHTASTIC_MESSAGE_SENT' => 'Message sent.',
+	'MESHTASTIC_LOG_MQTT_LIB_MISSING' => 'MQTT library not found. Please make sure you have MQTT module installed.',
+	'MESHTASTIC_LOG_CYCLE_START' => 'running',
+	'MESHTASTIC_LOG_CONNECTING_AUTH' => 'Connecting to %s:%s with username/password',
+	'MESHTASTIC_LOG_CONNECTING' => 'Connecting to %s:%s',
+	'MESHTASTIC_LOG_CONNECT_FAILED' => 'MQTT connection failed',
+	'MESHTASTIC_LOG_CONNECTED' => 'MQTT connected OK',
+	'MESHTASTIC_LOG_TOPICS_TO_WATCH' => 'Topics to watch: %s (Total: %s)',
+	'MESHTASTIC_LOG_PATH' => 'Path: %s',
+	'MESHTASTIC_LOG_SUBSCRIBING' => 'Subscribing to: %s',
+	'MESHTASTIC_LOG_ENTER_LOOP' => 'Entering processing loop',
+	'MESHTASTIC_LOG_PUBLISHING' => 'Publishing to %s : %s',
+	'MESHTASTIC_LOG_QUEUE_ERROR' => 'Error writing from queue \'%s\' to %s',
+	'MESHTASTIC_LOG_RESTART' => 'Restart command received.',
+	'MESHTASTIC_LOG_CYCLE_CLOSED' => 'Unexpected close of cycle: %s',
 );
 
 foreach ($dictionary as $key => $value) {

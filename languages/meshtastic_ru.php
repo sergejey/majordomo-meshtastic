@@ -20,6 +20,20 @@ $dictionary = array(
 	'MESHTASTIC_GATEWAY' => '(Шлюз)',
 	'MESHTASTIC_BATTERY' => 'батарея',
 	'MESHTASTIC_MESSAGE_SENT' => 'Сообщение отправлено.',
+	'MESHTASTIC_LOG_MQTT_LIB_MISSING' => 'Библиотека MQTT не найдена. Убедитесь, что установлен модуль MQTT.',
+	'MESHTASTIC_LOG_CYCLE_START' => 'запущен',
+	'MESHTASTIC_LOG_CONNECTING_AUTH' => 'Подключение к %s:%s с логином/паролем',
+	'MESHTASTIC_LOG_CONNECTING' => 'Подключение к %s:%s',
+	'MESHTASTIC_LOG_CONNECT_FAILED' => 'Не удалось подключиться к MQTT',
+	'MESHTASTIC_LOG_CONNECTED' => 'MQTT подключён',
+	'MESHTASTIC_LOG_TOPICS_TO_WATCH' => 'Отслеживаемые топики: %s (Всего: %s)',
+	'MESHTASTIC_LOG_PATH' => 'Путь: %s',
+	'MESHTASTIC_LOG_SUBSCRIBING' => 'Подписка на: %s',
+	'MESHTASTIC_LOG_ENTER_LOOP' => 'Вход в цикл обработки',
+	'MESHTASTIC_LOG_PUBLISHING' => 'Публикация в %s : %s',
+	'MESHTASTIC_LOG_QUEUE_ERROR' => 'Ошибка записи из очереди \'%s\' в %s',
+	'MESHTASTIC_LOG_RESTART' => 'Получена команда перезапуска.',
+	'MESHTASTIC_LOG_CYCLE_CLOSED' => 'Неожиданное завершение цикла: %s',
 );
 
 foreach ($dictionary as $key => $value) {
