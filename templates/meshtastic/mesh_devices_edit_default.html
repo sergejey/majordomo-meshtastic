@@ -22,7 +22,7 @@
 
  <div class="form-group">
   <label class="col-lg-5 control-label">
-   Track <a href="<#ROOTHTML#>panel/app_gpstrack.html" target="_blank">GPS data</a>:
+   <#LANG_MESHTASTIC_TRACK_GPS#> <a href="<#ROOTHTML#>panel/app_gpstrack.html" target="_blank"><#LANG_MESHTASTIC_GPS_DATA#></a>:
   </label>
   <div class="col-lg-7">
    <input type="radio" value="1" name="is_gps_tracker" [#if IS_GPS_TRACKER="1"#] checked[#endif#]> <#LANG_YES#>
@@ -32,7 +32,7 @@
 
  <div class="form-group">
   <label class="col-lg-5 control-label">
-   Allow system control by direct messages to gateway:
+   <#LANG_MESHTASTIC_ALLOW_CONTROL#>:
   </label>
   <div class="col-lg-7">
    <input type="radio" value="1" name="allow_control" [#if ALLOW_CONTROL="1"#] checked[#endif#]> <#LANG_YES#>
@@ -68,21 +68,21 @@
 
  <div class="form-group">
   <label for="short_name" class="col-lg-5 control-label">
-   Short name:
+   <#LANG_MESHTASTIC_SHORT_NAME#>:
   </label>
   <div class="col-lg-7"><input id="short_name" name="short_name" value="[#SHORT_NAME#]" disabled type="text" class="form-control"></div>
  </div>
 
  <div class="form-group">
   <label for="long_name" class="col-lg-5 control-label">
-   Long name:
+   <#LANG_MESHTASTIC_LONG_NAME#>:
   </label>
   <div class="col-lg-7"><input id="long_name" name="long_name" value="[#LONG_NAME#]" disabled type="text" class="form-control"></div>
  </div>
 
  <div class="form-group">
   <label for="hardware" class="col-lg-5 control-label">
-   Hardware:
+   <#LANG_MESHTASTIC_HARDWARE#>:
   </label>
   <div class="col-lg-7">
     <input id="hardware" name="hardware" value="[#HARDWARE#]" disabled type="text" class="form-control">

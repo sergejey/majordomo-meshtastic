@@ -16,20 +16,20 @@
 
             <div class="form-group[#if ERR_MQTT_HOST#] has-error[#endif#]">
                 <label>
-                    MQTT host:
+                    <#LANG_MESHTASTIC_MQTT_HOST#>:
                 </label>
                 <input type="text" name="mqtt_host" placeholder="localhost" value="[#MQTT_HOST#]" class="form-control">
             </div>
             <div class="form-group[#if ERR_MQTT_PORT#] has-error[#endif#]">
                 <label>
-                    MQTT port:
+                    <#LANG_MESHTASTIC_MQTT_PORT#>:
                 </label>
                 <input type="text" name="mqtt_port" placeholder="1883" value="[#MQTT_PORT#]" class="form-control">
             </div>
 
             <div class="form-group">
                 <label>
-                    Authorization required:
+                    <#LANG_MESHTASTIC_AUTH_REQUIRED#>:
                 </label>
                 <input type="radio" value="1" name="mqtt_auth" [#if MQTT_AUTH="1"#] checked[#endif#]> <#LANG_YES#>
                 <input type="radio" value="0" name="mqtt_auth" [#if MQTT_AUTH!="1"#] checked[#endif#]> <#LANG_NO#>
@@ -54,7 +54,7 @@
 
             <div class="form-group">
                 <label [#if ERR_BASE_TOPIC#] style="color:red;font-weight:bold"[#endif#]>
-                    Base topic:
+                    <#LANG_MESHTASTIC_BASE_TOPIC#>:
                 </label>
                 <input type="text" placeholder="msh" name="base_topic" value="[#BASE_TOPIC#]" class="form-control">
             </div>
