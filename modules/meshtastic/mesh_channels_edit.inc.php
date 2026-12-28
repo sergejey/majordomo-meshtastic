@@ -6,7 +6,7 @@ if ($this->mode == 'send') {
     $message = gr('message');
     if ($message!='') {
         $this->sendMessageToChannel($rec['CHANNEL_NUM'], $message);
-        $this->redirect("?view_mode=edit_mesh_channels&data_source=" . $rec['DATA_SOURCE'] . "&id=" . $rec['ID'] . "&ok_msg=" . urlencode('Message sent.'));
+        $this->redirect("?view_mode=edit_mesh_channels&data_source=" . $rec['DATA_SOURCE'] . "&id=" . $rec['ID'] . "&ok_msg=" . urlencode($this->t('MESHTASTIC_MESSAGE_SENT', 'Message sent.')));
     }
 }
 

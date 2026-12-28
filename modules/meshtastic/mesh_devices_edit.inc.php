@@ -66,7 +66,7 @@ if ($this->tab == 'text') {
         $message = gr('message');
         if ($message != '') {
             $this->sendMessageToDevice($rec['UID'], $message);
-            $this->redirect("?view_mode=" . $this->view_mode . "&data_source=" . $rec['DATA_SOURCE'] . "&id=" . $rec['ID'] . "&tab=" . $this->tab . "&ok_msg=" . urlencode('Message sent.'));
+            $this->redirect("?view_mode=" . $this->view_mode . "&data_source=" . $rec['DATA_SOURCE'] . "&id=" . $rec['ID'] . "&tab=" . $this->tab . "&ok_msg=" . urlencode($this->t('MESHTASTIC_MESSAGE_SENT', 'Message sent.')));
         }
     }
 
